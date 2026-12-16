@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3477-fruits-into-baskets-ii](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/3477-fruits-into-baskets-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/3934-smallest-unique-subarray) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SumitGh0sh/leetcode-dumpyard/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
 |  |
 | ------- |
